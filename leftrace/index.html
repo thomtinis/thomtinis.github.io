@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Leftrace: remove what uninstallers leave behind</title>
+<meta name="description" content="Free, open-source app for Windows 11 that records what installers add, shows the folders of your apps and removes leftovers. Works offline.">
+<meta property="og:title" content="Leftrace: remove what uninstallers leave behind">
+<meta property="og:description" content="Free, open-source app for Windows 11 that records what installers add, shows the folders of your apps and removes leftovers. Works offline.">
+<meta property="og:image" content="https://thomtinis.github.io/images/leftrace-apps.png">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="name" href="../">thomtinis</a><nav aria-label="Main"><a href="../universal/">UNIVERSAL</a><a href="../leftrace/" aria-current="page">Leftrace</a><a href="https://github.com/thomtinis">GitHub</a></nav></header>
+<main id="main">
+<section class="hero"><svg class="logo" viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="56"/><path d="M86 66v116h50"/><circle cx="184" cy="182" r="3"/></svg><h1>Leftrace</h1><p>See what your apps put on your PC, and remove what their uninstallers forget.</p><div class="actions"><a class="button" href="https://github.com/thomtinis/leftrace/releases/latest"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download Leftrace</a></div></section>
+<article class="feature"><div><h2>All your apps and their real size</h2><p>Desktop and Microsoft Store apps in one list. Sort by size to see what fills your drive.</p></div><picture><source srcset="../images/leftrace-dark.png" media="(prefers-color-scheme: dark)"><img src="../images/leftrace-apps.png" width="1650" height="1080" alt="All apps with logo and size"></picture></article>
+<article class="feature"><div><h2>Every folder it can find</h2><p>Leftrace sits in the tray and records what installers add. Open any folder of an app with one click.</p></div><picture><img src="../images/leftrace-details.png" width="1650" height="1350" alt="The folders and the install record of one app" loading="lazy"></picture></article>
+<article class="feature"><div><h2>Leftovers, clearly marked</h2><p>Only items marked "Certain" are ticked. Items marked "Probably" are your choice. Nothing is deleted before you confirm.</p></div><picture><img src="../images/leftrace-leftovers.png" width="1650" height="1875" alt="Leftovers marked certain or probably" loading="lazy"></picture></article>
+<p class="aside">The apps in these pictures are made up.</p>
+<section class="notes"><h2>Built to be careful</h2><ul>
+<li>Windows files, shared folders, personal folders and the folders of other apps are refused.</li>
+<li>Registry entries, services and scheduled tasks are backed up before they are removed.</li>
+<li>Links inside a folder are removed, but the files behind them stay.</li>
+<li>It works offline and saves only installs, not which programs you open.</li>
+</ul></section>
+<section class="notes"><h2>Before you install</h2><ul>
+<li>Made for Windows 11. Windows 10 is not tested yet.</li>
+<li>It installs for your user only and needs no administrator rights.</li>
+<li>The installer is not signed yet, so Windows may show "Windows protected your PC". Then choose <b>More info</b> and <b>Run anyway</b>. The download page shows a checksum to compare first.</li>
+<li>Files and folders are deleted permanently and are not in the backup. Start with an app you can easily install again.</li>
+<li>Removing Store apps, services, startup entries, scheduled tasks and anything that needs administrator rights is not fully tested yet.</li>
+</ul><p><a href="https://github.com/thomtinis/leftrace">Source code on GitHub</a></p></section>
+</main>
+<footer><p>Free and open source under the MIT licence. This website sets no cookies and has no tracking code. It is hosted by GitHub.</p></footer>
+</body>
+</html>
